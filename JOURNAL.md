@@ -13,4 +13,4 @@ I finished the Tube Squeezer Keychain in Onshape, fixed the circles and the SQUE
 
 Timelapse: https://lapse.hackclub.com/timelapse/yUlVf7rBmZS9
 
-**Total time spent: 30m**
+**Total time spent: 22m**
